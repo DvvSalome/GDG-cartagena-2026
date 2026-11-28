@@ -23,3 +23,24 @@ Todos los datos de los ejemplos reales de la charla salen de estas páginas. Las
 ## Para empezar
 - Cirq: https://quantumai.google/cirq (`pip install cirq`)
 - Qiskit: https://www.ibm.com/quantum/qiskit
+
+## Para estudiar (IBM)
+- Cursos gratis de IBM Quantum Learning: https://quantum.cloud.ibm.com/learning/courses
+- Basics of Quantum Information: https://quantum.cloud.ibm.com/learning/courses/basics-of-quantum-information
+- Serie en video (Qiskit en YouTube): https://youtube.com/playlist?list=PLOFEBzvs-VvqKKMXX4vbi4EB1uaErFMSO
+- Tutorial de Grover en Qiskit: https://quantum.cloud.ibm.com/docs/tutorials/grovers-algorithm
+- IBM Quantum Composer: https://quantum.cloud.ibm.com/composer
+- Plan Open (hasta 10 minutos por 28 días): https://quantum.cloud.ibm.com/docs/guides/plans-overview
+- Novedades del plan Open: https://www.ibm.com/quantum/blog/open-plan-updates
+- Precios: https://www.ibm.com/quantum/pricing
+
+## Para estudiar (Google)
+- Intro a Cirq: https://quantumai.google/cirq/start/intro
+- Cirq basics: https://quantumai.google/cirq/start/basics
+- Algoritmos de libro de texto en Cirq (incluye Grover): https://quantumai.google/cirq/experiments/textbook_algorithms
+- Tutoriales de Cirq: https://quantumai.google/cirq/tutorials
+- Código de Cirq: https://github.com/quantumlib/Cirq
+- Willow (dic. 2024): https://blog.google/technology/research/google-willow-quantum-chip/
+
+## Guía completa
+- Doc con todo el material de estudio y los pendientes por verificar: https://claude.ai/artifact/QpEtasHfsdbgpsYUt8USk4 (es privado; compártelo desde ahí si quieres que otros lo abran)
