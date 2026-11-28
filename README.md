@@ -2,6 +2,7 @@
 
 Charla de Salome Arboleda en el DevFest Cartagena (GDG), 28 de noviembre de 2026.
 
+- [`diapositivas.pdf`](diapositivas.pdf): las diapositivas tal como se ven (52 páginas, sin notas del orador).
 - [`slides.md`](slides.md): el texto de cada diapositiva.
 - [`fuentes.md`](fuentes.md): todas las fuentes con enlace.
 - [`circuito.py`](circuito.py): el circuito del ejemplo (superposición + entrelazamiento) para correr en tu laptop.
