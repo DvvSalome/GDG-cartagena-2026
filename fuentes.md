@@ -43,4 +43,4 @@ Todos los datos de los ejemplos reales de la charla salen de estas páginas. Las
 - Willow (dic. 2024): https://blog.google/technology/research/google-willow-quantum-chip/
 
 ## Guía completa
-- Doc con todo el material de estudio y los pendientes por verificar: https://claude.ai/artifact/QpEtasHfsdbgpsYUt8USk4 (es privado; compártelo desde ahí si quieres que otros lo abran)
+- Guías en PDF: `guias/01-fuentes-y-temas.pdf` y `guias/02-material-de-estudio.pdf`
